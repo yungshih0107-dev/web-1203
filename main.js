@@ -123,7 +123,10 @@ const PROJECTS = [
     client: "文化記憶保存計畫",
     medium: "3D 掃描 / 網頁典藏館",
     img: "images/works/work-08.jpg",
-    extraImg: "images/works/work-08b.jpg",
+    images: [ 
+      "images/works/work-08.jpg",
+      "images/works/work-08b.jpg",
+    ],
     desc: "將日常舊物（隨身聽、軟碟片、老式相機）進行數位化建檔，並以散落拼貼的網頁形式呈現每件物品背後的故事。"
   },
    {
@@ -134,7 +137,10 @@ const PROJECTS = [
     client: "字體設計工作坊",
     medium: "點陣字體設計 / 動態海報",
     img: "images/works/work-09.jpg",
-    extraImg: "images/works/work-09b.jpg",
+    images: [ 
+      "images/works/work-09a.png",
+      "images/works/work-09b.png",
+    ],
     desc: "以低解析度螢幕像素為靈感開發的實驗性中英文字體系統，結合動態海報展現字體在極端縮放下的幾何張力。"
   },
 ];
