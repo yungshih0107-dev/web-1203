@@ -582,7 +582,7 @@ function updateClock() {
  *     對應 style.css 中的 html[data-theme="..."]；選擇會存在瀏覽器 localStorage
  */
 const THEMES = [
-  { id: "cobalt", name: "COBALT" },
+  { id: "cobalt", name: "SKY" },
   { id: "lemon",  name: "LEMON" },
   { id: "grass",  name: "GRASS" },
   { id: "pink",   name: "PINK" }
