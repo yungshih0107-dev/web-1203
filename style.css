@@ -46,6 +46,15 @@ body {
   transition: background-color 0.4s steps(4);
 }
 
+html { transition: --dot-color 0.4s steps(4); }   /* 圓點換色的定格過渡 */
+
+body {
+  background-color: var(--canvas-bg);
+  background-image: radial-gradient(circle closest-side, var(--dot-color) 0 77%, transparent 79%);
+  background-size: var(--dot-pitch) var(--dot-pitch);
+  /* 其餘原有設定不變 */
+}
+
 /* ---------- 3. 貼紙元件（圖2：復古價格標籤） ---------- */
 .sticker, .retro-btn {
   --bg: var(--cream);
@@ -555,17 +564,9 @@ body::after  { background: radial-gradient(ellipse at center, rgb(60, 34, 10) 52
                mix-blend-mode: multiply; opacity: var(--film-strength); }
 
 @property --dot-color { syntax: "<color>"; inherits: true; initial-value: #108dfc; }
-:root { --dot-color: #fbe609; --dot-pitch: 95px; }   /* 圓點顏色、間距 */
+:root { --dot-color: #f6989c; --dot-pitch: 39px; }   /* 圓點顏色、間距 */
 
 /* 每個主題各配一個圓點色（放在原本的主題規則裡） */
-html[data-theme="lemon"] { --canvas-bg: #fbe609; --dot-color: #f6989c; }
+html[data-theme="lemon"] { --canvas-bg: #fbe609; --dot-color: #108dfc; }
 html[data-theme="grass"] { --canvas-bg: #6eb905; --dot-color: #ff5e27; }
 html[data-theme="pink"]  { --canvas-bg: #f6989c; --dot-color: #6eb905; }
-
-.dots {
-  position: absolute; inset: 0; z-index: 0; pointer-events: none;
-  background-image: radial-gradient(circle closest-side, var(--dot-color) 0 77%, transparent 50%);
-  background-size: var(--dot-pitch) var(--dot-pitch);
-  transition: --dot-color 0.4s steps(4);
-}
-/* 手機：@media (max-width:768px) 裡加 --dot-pitch: 84px; */
