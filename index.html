@@ -16,7 +16,7 @@
 
   <!-- 載入動畫（圖片載入完成後消失，物件以定格動畫飛入） -->
   <div id="loader" role="status" aria-live="polite">
-    <div class="sticker s-burst c-red loader-burst"><small>LOADING</small><b><span id="loader-num">0</span>%</b><small>OFF</small></div>
+    <div class="sticker s-burst c-red loader-burst"><small>LOADING</small><b><span id="loader-num">0</span>%</b><small>SLAY</small></div>
     <div class="sticker s-notch c-yellow loader-tag">PLEASE WAIT 等等偶!</div>
   </div>
 
@@ -39,9 +39,9 @@
       <nav class="main-nav" aria-label="主導覽列">
         <button class="sticker s-circle c-red active" style="--rot: -6deg" data-nav="canvas" onclick="switchView('canvas')"><b>BASKET</b><small>臭臭籃子</small></button>
         <button class="sticker s-circle c-yellow" style="--rot: 4deg" data-nav="archive" onclick="switchView('archive')"><b>INDEX</b><small>作品清單</small></button>
-        <button class="sticker s-circle c-pink" style="--rot: -3deg" data-nav="about" onclick="switchView('about')"><b>INFO</b><small>關於經歷</small></button>
-        <button class="sticker s-circle c-sky" style="--rot: 5deg" data-nav="contact" onclick="switchView('contact')"><b>MSG</b><small>聯絡留言</small></button>
-        <button class="sticker s-hang c-lime" style="--rot: -4deg" id="theme-btn" onclick="cycleTheme()" title="切換主題顏色">
+        <button class="sticker s-circle c-pink" style="--rot: -3deg" data-nav="about" onclick="switchView('about')"><b>INFO</b><small>我的經歷</small></button>
+        <button class="sticker s-circle c-sky" style="--rot: 5deg" data-nav="contact" onclick="switchView('contact')"><b>MSG</b><small>如何找我</small></button>
+        <button class="sticker s-hang c-lime" style="--rot: -4deg" id="theme-btn" onclick="cycleTheme()" title="點我換顏色!">
           <span class="theme-swatch"></span><b>THEME</b><small id="theme-name">COBALT</small>
         </button>
       </nav>
@@ -50,7 +50,7 @@
     <!-- 復古跑馬燈：和貼紙按鈕列一起固定在頁面上方 -->
     <div class="marquee-bar">
     <div class="marquee-track">
-      ★ WELCOME TO JASSSSSIE07_ART PORTFOLIO ★ 提示：可直接用滑鼠或手指「拖拉移動」畫布上的任何圖片與貼紙，點擊作品卡片可開啟詳細專案視窗！ ★ AVAILABLE FOR FREELANCE & ART DIRECTION 2026 ★
+      ★ WELCOME TO JASSSSSIE07_ART.SITE ★ 可直接用滑鼠或手指拖拉移動臭臭籃子裡的任何物件，點擊作品卡片可以看更多精彩內容ㄛ！ ★ PORTFOLIO 2025~2026 CREATED FROM HUANG YONGSHIH ★
     </div>
   </div>
   </header>
@@ -65,14 +65,14 @@
       <div class="canvas-hud">
         <div class="filter-group">
           <button class="sticker s-notch c-cream active" style="--rot: -2deg" data-filter="ALL" onclick="filterCanvas('ALL')">ALL<small>全部</small></button>
-          <button class="sticker s-notch c-yellow" style="--rot: 2deg" data-filter="GRAPHIC" onclick="filterCanvas('GRAPHIC')">GRAPHIC<small>平面</small></button>
-          <button class="sticker s-notch c-pink" style="--rot: -3deg" data-filter="WEB" onclick="filterCanvas('WEB')">WEB<small>互動</small></button>
-          <button class="sticker s-notch c-lime" style="--rot: 3deg" data-filter="PHOTO" onclick="filterCanvas('PHOTO')">PHOTO<small>攝影</small></button>
+          <button class="sticker s-notch c-yellow" style="--rot: 2deg" data-filter="GRAPHIC" onclick="filterCanvas('GRAPHIC')">ARTWORK<small>插畫</small></button>
+          <button class="sticker s-notch c-pink" style="--rot: -3deg" data-filter="WEB" onclick="filterCanvas('WEB')">LAYOUT<small>排版</small></button>
+          <button class="sticker s-notch c-lime" style="--rot: 3deg" data-filter="PHOTO" onclick="filterCanvas('PHOTO')">OTHER<small>其他</small></button>
         </div>
 
         <div class="action-group">
-          <button class="sticker s-burst c-red" style="--rot: 5deg" onclick="scatterAllItems(true)"><b>SCATTER</b><small>隨機散落</small></button>
-          <button class="sticker s-oval c-orange" style="--rot: -4deg" onclick="tidyGridItems()"><b>GRID</b><small>整齊排列</small></button>
+          <button class="sticker s-burst c-red" style="--rot: 5deg" onclick="scatterAllItems(true)"><b>SCATTER</b><small>隨機亂擺</small></button>
+          <button class="sticker s-oval c-orange" style="--rot: -4deg" onclick="tidyGridItems()"><b>GRID</b><small>排整齊</small></button>
         </div>
       </div>
 
@@ -287,7 +287,7 @@
           <button class="retro-btn" onclick="navigateProject(-1)">◀ 上一件 (PREV)</button>
           <button class="retro-btn" onclick="navigateProject(1)">下一件 (NEXT) ▶</button>
         </div>
-        <button class="retro-btn accent" onclick="closeProjectModal()">關閉視窗 [ESC]</button>
+        <button class="retro-btn accent" onclick="closeProjectModal()">關閉視窗 (ESC)</button>
       </div>
     </div>
   </div>
@@ -299,7 +299,7 @@
   </footer>
 
   <!-- ==================== 復古錄音機：點擊播放 / 停止隨機音樂 ==================== -->
-  <button id="cassette" class="cassette" type="button" onclick="toggleCassette()" aria-pressed="false" aria-label="播放或停止音樂" title="點擊播放隨機音樂，再點一次停止">
+  <button id="cassette" class="cassette" type="button" onclick="toggleCassette()" aria-pressed="false" aria-label="播放或停止音樂" title="點我播放動人音樂，再點一次停止">
     <span class="cassette-notes" id="cassette-notes"></span>
     <svg viewBox="0 0 220 140" aria-hidden="true">
       <defs>

@@ -107,10 +107,10 @@ const PROJECTS = [
  * 裝飾性復古貼紙資料 (同樣可於畫布中自由拖拉)
  */
 const STICKERS = [
-  { text: "<small>SPECIAL SALE</small><b>$2.99</b>", cls: "s-circle c-cream", rot: -8 },
-  { text: "<small>SALE PRICE</small><b>97¢</b>", cls: "s-burst c-red", rot: 6 },
-  { text: "<small>OUR PRICE</small><b>$3.99</b>", cls: "s-tag c-sky", rot: -4 },
-  { text: "<b>1.50</b>", cls: "s-stripe c-white", rot: 5 }
+  { text: "<small>SPECIAL SALE</small><b>RK.800</b>", cls: "s-circle c-cream", rot: -8 },
+  { text: "<small>SEXY PRICE</small><b>FREE</b>", cls: "s-burst c-red", rot: 6 },
+  { text: "<small>OUR PRICE</small><b>NT.67</b>", cls: "s-tag c-sky", rot: -4 },
+  { text: "<b>1.07</b>", cls: "s-stripe c-white", rot: 5 }
 ];
 
 // 全域狀態管理
@@ -780,7 +780,7 @@ function playRandomTrack() {
     .catch((err) => {
       if (err.name === "AbortError") return; // 快速連點造成的中斷，忽略
       stopMusic();
-      showToast(`找不到音樂檔：${track.src}`);
+      showToast(`找不到音樂ㄟ：${track.src}`);
     });
 }
 
