@@ -9,8 +9,13 @@ const PROJECTS = [
     year: "2026",
     client: "聲波實驗室 SoundLab",
     medium: "海報設計 / 孔版印刷 Risograph",
-    img: "images/works/work-01.jpg",
-    extraImg: "images/works/work-01b.jpg",
+    img: "images/works/work-01.png",
+     images: [ 
+      "images/works/work-01a.png",
+      "images/works/work-01b.png",
+      "images/works/work-01c.png",
+      "images/works/work-01d.png",
+    ],
     desc: "為電子音樂節打造的視覺識別系統，結合早期的類比電視雜訊與螢光油墨雙色套印，呈現迷幻且具顆粒感的復古未來主義。"
   },
   {
@@ -20,8 +25,15 @@ const PROJECTS = [
     year: "2025",
     client: "台北數位藝術節",
     medium: "互動網頁 / HTML5 Canvas",
-    img: "images/works/work-02.jpg",
-    extraImg: "images/works/work-02b.jpg",
+    img: "images/works/work-02.png",
+    images: [ 
+      "images/works/work-02a.png",
+      "images/works/work-02b.png",
+      "images/works/work-02c.png",
+      "images/works/work-02d.png",
+      "images/works/work-02e.png",
+      "images/works/work-02f.png",
+    ],
     desc: "探索非線性閱讀體驗的實驗性網站，將詩歌拆解為可隨意拖曳重組的視窗碎片，每位訪客都能編排屬於自己的數位詩集。"
   },
   {
@@ -33,7 +45,6 @@ const PROJECTS = [
     medium: "35mm 底片攝影 / 手工攝影集",
     img: "images/works/work-03.png",
     images: [ 
-      "images/works/work-03.png",
       "images/works/work-03a.png",
       "images/works/work-03b.png",
       "images/works/work-03c.png",
@@ -48,8 +59,12 @@ const PROJECTS = [
     year: "2024",
     client: "獨立出版工作室",
     medium: "書籍裝幀 / 排版設計",
-    img: "images/works/work-04.jpg",
-    extraImg: "images/works/work-04b.jpg",
+    img: "images/works/work-04.png",
+      images: [ 
+      "images/works/work-04a.png",
+      "images/works/work-04b.png",
+      "images/works/work-04c.png",
+    ],
     desc: "收錄台灣 1970 年代現代主義與粗獷主義公共建築，以高對比黑白網點印刷與等寬字體編排，向早期建築檔案致敬。"
   },
   {
@@ -60,7 +75,10 @@ const PROJECTS = [
     client: "Muses 線上展覽",
     medium: "Creative Coding / 互動介面",
     img: "images/works/work-05.jpg",
-    extraImg: "images/works/work-05b.jpg",
+    images: [ 
+      "images/works/work-05.jpg",
+      "images/works/work-05b.jpg",
+    ],
     desc: "重現 90 年代個人電腦作業系統的懷舊介面，讓使用者在模擬的資料夾、記事本與小畫家視窗中探索當代藝術家的創作手稿。"
   },
   {
@@ -86,8 +104,15 @@ const PROJECTS = [
     year: "2023",
     client: "字體設計工作坊",
     medium: "點陣字體設計 / 動態海報",
-    img: "images/works/work-07.jpg",
-    extraImg: "images/works/work-07b.jpg",
+    img: "images/works/work-07.png",
+    images: [ 
+      "images/works/work-07a.png",
+      "images/works/work-07b.png",
+      "images/works/work-07c.png",
+      "images/works/work-07d.png",
+      "images/works/work-07e.png",
+      "images/works/work-07f.png",
+    ],
     desc: "以低解析度螢幕像素為靈感開發的實驗性中英文字體系統，結合動態海報展現字體在極端縮放下的幾何張力。"
   },
   {
