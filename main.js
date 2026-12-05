@@ -29,10 +29,6 @@ const PROJECTS = [
     images: [ 
       "images/works/work-02a.png",
       "images/works/work-02b.png",
-      "images/works/work-02c.png",
-      "images/works/work-02d.png",
-      "images/works/work-02e.png",
-      "images/works/work-02f.png",
     ],
     desc: "探索非線性閱讀體驗的實驗性網站，將詩歌拆解為可隨意拖曳重組的視窗碎片，每位訪客都能編排屬於自己的數位詩集。"
   },
