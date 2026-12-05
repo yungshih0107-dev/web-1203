@@ -584,7 +584,7 @@ body::after  { background: radial-gradient(ellipse at center, rgb(60, 34, 10) 52
                mix-blend-mode: multiply; opacity: var(--film-strength); }
 
 @property --dot-color { syntax: "<color>"; inherits: true; initial-value: #108dfc; }
-:root { --dot-color: #f6989c; --dot-pitch: 39px; }   /* 圓點顏色、間距 */
+:root { --dot-color: #f6989c; --dot-pitch: 74px; }   /* 圓點顏色、間距 */
 
 /* 每個主題各配一個圓點色（放在原本的主題規則裡） */
 html[data-theme="lemon"] { --canvas-bg: #fbe609; --dot-color: #108dfc; }
