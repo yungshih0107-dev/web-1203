@@ -590,3 +590,5 @@ body::after  { background: radial-gradient(ellipse at center, rgb(60, 34, 10) 52
 html[data-theme="lemon"] { --canvas-bg: #fbe609; --dot-color: #108dfc; }
 html[data-theme="grass"] { --canvas-bg: #6eb905; --dot-color: #ff5e27; }
 html[data-theme="pink"]  { --canvas-bg: #f6989c; --dot-color: #6eb905; }
+
+

@@ -31,7 +31,7 @@ const PROJECTS = [
     year: "2025",
     client: "自主攝影計畫",
     medium: "35mm 底片攝影 / 手工攝影集",
-    img: "images/works/work-03.jpg",
+    img: "images/works/work-03.png",
     extraImg: "images/works/work-03b.jpg",
     desc: "使用過期底片記錄深夜東京街頭的霓虹招牌與自動販賣機微光，全書採用裸背線裝工藝，展現粗獷的時間痕跡。"
   },
