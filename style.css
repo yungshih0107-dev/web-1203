@@ -50,7 +50,7 @@ html { transition: --dot-color 0.4s steps(4); }   /* 圓點換色的定格過渡
 
 body {
   background-color: var(--canvas-bg);
-  background-image: radial-gradient(circle closest-side, var(--dot-color) 0 77%, transparent 79%);
+  background-image: radial-gradient(circle closest-side, var(--dot-color) 0 77%, transparent 50%);
   background-size: var(--dot-pitch) var(--dot-pitch);
   /* 其餘原有設定不變 */
 }
