@@ -544,3 +544,28 @@ footer.status-bar { position: fixed; left: 10px; right: 10px; bottom: 6px; z-ind
 @media (prefers-reduced-motion: reduce) {
   .loader-burst, .loader-tag, .wipe-block, .wipe-text, .marquee-track { animation: none !important; }
 }
+
+:root { --film-strength: 1; }   /* 0 = 關閉，1 = 預設，可調 0~1.5 */
+
+body::before, body::after { content:""; position:fixed; inset:0; z-index:99999; pointer-events:none; }
+body::before { background: var(--grain) 0 0 / 200px; mix-blend-mode: overlay;
+               opacity: calc(0.6 * var(--film-strength)); }
+body::after  { background: radial-gradient(ellipse at center, rgb(60, 34, 10) 52%, rgb(134, 0, 0) 100%),
+                           var(--mottle) 0 0 / 640px, rgba(186,158,118,0.34);
+               mix-blend-mode: multiply; opacity: var(--film-strength); }
+
+@property --dot-color { syntax: "<color>"; inherits: true; initial-value: #108dfc; }
+:root { --dot-color: #fbe609; --dot-pitch: 95px; }   /* 圓點顏色、間距 */
+
+/* 每個主題各配一個圓點色（放在原本的主題規則裡） */
+html[data-theme="lemon"] { --canvas-bg: #fbe609; --dot-color: #f6989c; }
+html[data-theme="grass"] { --canvas-bg: #6eb905; --dot-color: #ff5e27; }
+html[data-theme="pink"]  { --canvas-bg: #f6989c; --dot-color: #6eb905; }
+
+.dots {
+  position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background-image: radial-gradient(circle closest-side, var(--dot-color) 0 77%, transparent 50%);
+  background-size: var(--dot-pitch) var(--dot-pitch);
+  transition: --dot-color 0.4s steps(4);
+}
+/* 手機：@media (max-width:768px) 裡加 --dot-pitch: 84px; */
