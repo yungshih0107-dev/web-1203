@@ -32,7 +32,13 @@ const PROJECTS = [
     client: "自主攝影計畫",
     medium: "35mm 底片攝影 / 手工攝影集",
     img: "images/works/work-03.png",
-    extraImg: "images/works/work-03b.jpg",
+    images: [ 
+      "images/works/work-03.png",
+      "images/works/work-03a.png",
+      "images/works/work-03b.png",
+      "images/works/work-03c.png",
+      "images/works/work-03d.png",
+    ],
     desc: "使用過期底片記錄深夜東京街頭的霓虹招牌與自動販賣機微光，全書採用裸背線裝工藝，展現粗獷的時間痕跡。"
   },
   {
@@ -64,8 +70,13 @@ const PROJECTS = [
     year: "2023",
     client: "當代視覺季刊",
     medium: "掃描器實驗攝影 / 混合媒材",
-    img: "images/works/work-06.jpg",
-    extraImg: "images/works/work-06b.jpg",
+    img: "images/works/work-06.png",
+    images: [ 
+      "images/works/work-06a.jpg",
+      "images/works/work-06b.png",
+      "images/works/work-06c.png",
+      "images/works/work-06d.png",
+    ],
     desc: "利用平台式掃描器在掃描過程中移動透明壓克力與反光材質，捕捉光線折射與數位感測器產生的意外色彩條紋。"
   },
   {
@@ -479,10 +490,11 @@ function openProjectModal(index) {
   document.getElementById("modal-medium").textContent = proj.medium;
   document.getElementById("modal-desc").textContent = proj.desc;
 
-  document.getElementById("modal-gallery").innerHTML = `
-    <img src="${proj.img}" alt="${proj.title} 主視覺" />
-    <img src="${proj.extraImg}" alt="${proj.title} 細節圖" />
-  `;
+const list = proj.images || [proj.img, proj.extraImg];   // 有 images 就用它，沒有就維持原本兩張
+document.getElementById("modal-gallery").innerHTML = list
+  .filter(Boolean)
+  .map((src, i) => `<img src="${src}" alt="${proj.title} 圖 ${i + 1}" loading="lazy" />`)
+  .join("");
 
   document.getElementById("project-modal-backdrop").classList.add("open");
   document.body.classList.add("modal-open");     // 隱藏跑馬燈，避免擋住彈窗

@@ -380,7 +380,7 @@ table.retro-table tbody tr:hover {
 .modal-gallery {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 0px;
 }
 
 .modal-gallery img {          /* 原圖呈現：不加框、陰影、濾鏡或疊色 */
@@ -592,3 +592,8 @@ html[data-theme="grass"] { --canvas-bg: #6eb905; --dot-color: #ff5e27; }
 html[data-theme="pink"]  { --canvas-bg: #f6989c; --dot-color: #6eb905; }
 
 
+/* 透明 PNG 作品：去掉紙張底色與紙紋，卡片外形直接跟著圖案走 */
+.art-card-frame:not(.sticker):has(img[src$=".png"]) { background: none; overflow: visible; }
+.art-card-frame:not(.sticker):has(img[src$=".png"])::before,
+.art-card-frame:not(.sticker):has(img[src$=".png"])::after { display: none; }   /* 關掉紙紋與老化顆粒 */
+.art-card-frame img[src$=".png"] { aspect-ratio: auto; object-fit: contain; filter: none; }
