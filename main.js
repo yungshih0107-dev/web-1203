@@ -754,7 +754,7 @@ const PLAYLIST = [
   { title: "Pandora-Trust Me.", src: "audio/Trust Me - Pandora.mp3" },
   { title: "Joey Valence & Brae-OK.", src: "audio/Joey Valence & Brae - OK (Visualizer) - Joey Valence & Brae.mp3" },
 ];
-const NOTE_COLORS = ["#ffe14d", "#ff2e93", "#b6e61e", "#fff3dc", "#58a6e6"];
+const NOTE_COLORS = ["#ebed04", "#f8979c", "#6bb808", "#ebdad2", "#108dfc"];
 
 const player = new Audio();
 player.volume = 0.6;
