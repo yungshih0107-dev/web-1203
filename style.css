@@ -30,7 +30,7 @@
 /* 主題 = 換畫布底色；新增主題：複製一組並在 main.js 的 THEMES 加一筆 */
 html[data-theme="lemon"] { --canvas-bg: #fbe609; }
 html[data-theme="grass"] { --canvas-bg: #6eb905; }
-html[data-theme="pink"]  { --canvas-bg: #f6989c; }
+html[data-theme="pig"]  { --canvas-bg: #f6989c; }
 
 /* ---------- 2. 基礎 ---------- */
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
