@@ -495,7 +495,7 @@ footer.status-bar { position: fixed; left: 10px; right: 10px; bottom: 6px; z-ind
 .status-panel { padding: 2px 10px; background: var(--cream); color: var(--red); font: 400 12px/1.6 var(--font-sticker); letter-spacing: 0.8px; border-radius: 2px; }
 
 /* 復古錄音機（時間標籤上方）：點擊播放 / 停止，播放時卷軸以定格動畫旋轉、音符飄出 */
-.cassette { position: fixed; right: 12px; bottom: 44px; z-index: 9100; width: 150px; padding: 0; background: none; border: 0; cursor: pointer; transform: rotate(-4deg); filter: drop-shadow(3px 5px 0 rgba(0, 0, 0, 0.3)); transition: transform 0.18s cubic-bezier(0.3, 1.7, 0.5, 1); }
+.cassette { position: fixed; right: 30px; bottom: 44px; z-index: 9100; width: 150px; padding: 0; background: none; border: 0; cursor: pointer; transform: rotate(-4deg); filter: drop-shadow(3px 5px 0 rgba(0, 0, 0, 0.3)); transition: transform 0.18s cubic-bezier(0.3, 1.7, 0.5, 1); }
 .cassette svg { display: block; width: 100%; height: auto; overflow: visible; }
 .cassette:hover { transform: rotate(0deg) scale(1.07); }
 .cassette:active { transform: rotate(-4deg) scale(0.94); }
