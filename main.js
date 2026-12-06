@@ -88,7 +88,8 @@ const PROJECTS = [
     medium: "掃描器實驗攝影 / 混合媒材",
     img: "images/works/work-06.png",
     images: [ 
-      "images/works/work-06a.png",
+      "images/works/work-06.png",
+      "images/works/work-06a.jpg",
       "images/works/work-06b.png",
       "images/works/work-06c.png",
       "images/works/work-06d.png",
@@ -148,6 +149,23 @@ const PROJECTS = [
       "images/works/work-09b.png",
     ],
     desc: "以低解析度螢幕像素為靈感開發的實驗性中英文字體系統，結合動態海報展現字體在極端縮放下的幾何張力。"
+  },
+    {
+    id: "PRJ-06",
+    title: "CHROMATIC NOISE 色彩噪點",
+    category: "PHOTO",
+    year: "2023",
+    client: "當代視覺季刊",
+    medium: "掃描器實驗攝影 / 混合媒材",
+    img: "images/works/work-10.png",
+    images: [ 
+      "images/works/work-10.png",
+      "images/works/work-10a.png",
+      "images/works/work-10b.png",
+      "images/works/work-10c.png",
+      "images/works/work-10d.png",
+    ],
+    desc: "利用平台式掃描器在掃描過程中移動透明壓克力與反光材質，捕捉光線折射與數位感測器產生的意外色彩條紋。"
   },
 ];
 
