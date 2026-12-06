@@ -25,7 +25,7 @@ const PROJECTS = [
     year: "2025",
     client: "台北數位藝術節",
     medium: "互動網頁 / HTML5 Canvas",
-    img: "images/works/work-02.png",
+    img: "images/works/work-02.jpg",
     images: [ 
       "images/works/work-02a.png",
       "images/works/work-02b.png",
@@ -70,10 +70,12 @@ const PROJECTS = [
     year: "2024",
     client: "Muses 線上展覽",
     medium: "Creative Coding / 互動介面",
-    img: "images/works/work-05.jpg",
+    img: "images/works/work-05.png",
     images: [ 
-      "images/works/work-05.jpg",
-      "images/works/work-05b.jpg",
+      "images/works/work-05a.png",
+      "images/works/work-05b.png",
+      "images/works/work-05c.png",
+      "images/works/work-05d.png",
     ],
     desc: "重現 90 年代個人電腦作業系統的懷舊介面，讓使用者在模擬的資料夾、記事本與小畫家視窗中探索當代藝術家的創作手稿。"
   },
@@ -86,7 +88,7 @@ const PROJECTS = [
     medium: "掃描器實驗攝影 / 混合媒材",
     img: "images/works/work-06.png",
     images: [ 
-      "images/works/work-06a.jpg",
+      "images/works/work-06a.png",
       "images/works/work-06b.png",
       "images/works/work-06c.png",
       "images/works/work-06d.png",
@@ -132,9 +134,11 @@ const PROJECTS = [
     year: "2023",
     client: "字體設計工作坊",
     medium: "點陣字體設計 / 動態海報",
-    img: "images/works/work-09.jpg",
+    img: "images/works/work-09.png",
     images: [ 
       "images/works/work-09a.png",
+      "images/works/work-09c.png",
+      "images/works/work-09d.png",
       "images/works/work-09b.png",
     ],
     desc: "以低解析度螢幕像素為靈感開發的實驗性中英文字體系統，結合動態海報展現字體在極端縮放下的幾何張力。"
