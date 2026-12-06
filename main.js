@@ -594,8 +594,8 @@ function copyEmail() {
 
 function initGuestbook() {
   const defaultEntries = [
-    { name: "Pixel_Nomad", time: "2026/12/01", msg: "很喜歡這種可以隨意拖拉圖片的手感，很有 90 年代網路的自由精神！" },
-    { name: "Muses_Curator", time: "2026/11/24", msg: "Risograph 的色彩表現太迷人了，期待看到更多實體刊物作品。" }
+    { name: "黃ㄕㄕ", time: "2026/12/07", msg: "歡迎自由留言給我ㄛ!" },
+    { name: "黃阿擴", time: "2026/12/07", msg: "滾滾長江東逝水" }
   ];
   const listEl = document.getElementById("guestbook-list");
   listEl.innerHTML = defaultEntries.map(item => createGuestbookHTML(item)).join("");
