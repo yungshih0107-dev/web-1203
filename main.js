@@ -159,7 +159,6 @@ const PROJECTS = [
     medium: "掃描器實驗攝影 / 混合媒材",
     img: "images/works/work-10.png",
     images: [ 
-      "images/works/work-10.png",
       "images/works/work-10a.png",
       "images/works/work-10b.png",
       "images/works/work-10c.png",
