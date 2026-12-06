@@ -25,7 +25,7 @@ const PROJECTS = [
     year: "2025",
     client: "台北數位藝術節",
     medium: "互動網頁 / HTML5 Canvas",
-    img: "images/works/work-02.jpg",
+    img: "images/works/work-02.png",
     images: [ 
       "images/works/work-02a.png",
       "images/works/work-02b.png",
