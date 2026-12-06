@@ -164,6 +164,7 @@ const PROJECTS = [
       "images/works/work-10b.png",
       "images/works/work-10c.png",
       "images/works/work-10d.png",
+      "images/works/work-10e.png",
     ],
     desc: "利用平台式掃描器在掃描過程中移動透明壓克力與反光材質，捕捉光線折射與數位感測器產生的意外色彩條紋。"
   },
