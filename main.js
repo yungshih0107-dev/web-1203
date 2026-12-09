@@ -594,7 +594,7 @@ function copyEmail() {
 
 function initGuestbook() {
   const defaultEntries = [
-    { name: "黃ㄕㄕ", time: "2026/12/07", msg: "歡迎自由留言給我ㄛ!" },
+    { name: "黃ㄕㄕ", time: "2026/12/07", msg: "歡迎自由留言給我ㄛ!(真的可以留)" },
     { name: "黃阿擴", time: "2026/12/07", msg: "滾滾長江東逝水" }
   ];
   const listEl = document.getElementById("guestbook-list");
