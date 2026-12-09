@@ -4,11 +4,11 @@
 const PROJECTS = [
   {
     id: "PRJ-01",
-    title: "SYNTHETIC DREAMS 合成夢境",
-    category: "GRAPHIC",
+    title: "LAMAR & THEODORE",
+    category: "ARTWORK",
     year: "2026",
-    client: "聲波實驗室 SoundLab",
-    medium: "海報設計 / 孔版印刷 Risograph",
+    client: "認親卡 / NiCE2 創·迴響2",
+    medium: "電繪 / CLIP STUDIO PAINT",
     img: "images/works/work-01.png",
      images: [ 
       "images/works/work-01a.png",
@@ -16,29 +16,29 @@ const PROJECTS = [
       "images/works/work-01c.png",
       "images/works/work-01d.png",
     ],
-    desc: "為電子音樂節打造的視覺識別系統，結合早期的類比電視雜訊與螢光油墨雙色套印，呈現迷幻且具顆粒感的復古未來主義。"
+    desc: "感謝耐斯二逼我畫畫，用對稱圖形好舒服，圖三背景位於俄羅斯，跟圖中人物沒有任何關係我只是覺得當背景感覺很酷，我當時有點迷戀上粗獷主義建築，簡直是全地球最美的建築。"
   },
   {
     id: "PRJ-02",
-    title: "HYPERTEXT GARDEN 超文本花園",
-    category: "WEB",
-    year: "2025",
-    client: "台北數位藝術節",
-    medium: "互動網頁 / HTML5 Canvas",
+    title: "JASSIE PORTFOLIO",
+    category: "LAYOUT",
+    year: "2026",
+    client: "作業 / 個人作品集",
+    medium: "排版 / Adobe InDesign",
     img: "images/works/work-02.png",
     images: [ 
       "images/works/work-02a.png",
       "images/works/work-02b.png",
     ],
-    desc: "探索非線性閱讀體驗的實驗性網站，將詩歌拆解為可隨意拖曳重組的視窗碎片，每位訪客都能編排屬於自己的數位詩集。"
+    desc: "有點過於極繁但是算了排起來還是挺好玩的，我在裡面藏了很多小彩蛋，我太依賴把字壓扁黏在一起跟重複用字，英語母語人士可能會看得很難受，感覺像瘋狂跳出彈跳式廣告要你接受我們的餅乾。"
   },
   {
     id: "PRJ-03",
-    title: "TOKYO MIDNIGHT 35MM",
-    category: "PHOTO",
-    year: "2025",
-    client: "自主攝影計畫",
-    medium: "35mm 底片攝影 / 手工攝影集",
+    title: "DBH FAN MERCHANDISE",
+    category: "OTHER",
+    year: "2026",
+    client: "商品 / BIO14 歐美主題ONLY場",
+    medium: "電繪 / CLIP STUDIO PAINT",
     img: "images/works/work-03.png",
     images: [ 
       "images/works/work-03a.png",
@@ -46,30 +46,30 @@ const PROJECTS = [
       "images/works/work-03c.png",
       "images/works/work-03d.png",
     ],
-    desc: "使用過期底片記錄深夜東京街頭的霓虹招牌與自動販賣機微光，全書採用裸背線裝工藝，展現粗獷的時間痕跡。"
+    desc: "歐美翁工商圖，我第一次擺好感人，沒想到跑漫展還可以坐著屁屁很舒服，但印商品好花錢好恐怖，擺攤當天還睡過頭趕不上高鐵只能改坐自由座，金錢真的買得到時間耶（唉）。"
   },
   {
     id: "PRJ-04",
-    title: "BRUTALIST ARCHIVE 粗獷建築誌",
-    category: "GRAPHIC",
-    year: "2024",
-    client: "獨立出版工作室",
-    medium: "書籍裝幀 / 排版設計",
+    title: "APPLE DOODLES",
+    category: "ARTWORK",
+    year: "2026",
+    client: "純爽",
+    medium: "電繪 / CLIP STUDIO PAINT",
     img: "images/works/work-04.png",
       images: [ 
       "images/works/work-04a.png",
       "images/works/work-04b.png",
       "images/works/work-04c.png",
     ],
-    desc: "收錄台灣 1970 年代現代主義與粗獷主義公共建築，以高對比黑白網點印刷與等寬字體編排，向早期建築檔案致敬。"
+    desc: "熱愛低清蘋果跟小眼球。"
   },
   {
     id: "PRJ-05",
-    title: "OS_98 VIRTUAL DESKTOP",
-    category: "WEB",
-    year: "2024",
-    client: "Muses 線上展覽",
-    medium: "Creative Coding / 互動介面",
+    title: "田中一光 BOOK COVER",
+    category: "LAYOUT",
+    year: "2026",
+    client: "作業 / 書封設計",
+    medium: "排版 / Adobe InDesign",
     img: "images/works/work-05.png",
     images: [ 
       "images/works/work-05a.png",
@@ -77,15 +77,15 @@ const PROJECTS = [
       "images/works/work-05c.png",
       "images/works/work-05d.png",
     ],
-    desc: "重現 90 年代個人電腦作業系統的懷舊介面，讓使用者在模擬的資料夾、記事本與小畫家視窗中探索當代藝術家的創作手稿。"
+    desc: "我對Mockup ptsd了，老師說太紅了我也覺得下次加油，還是喜歡把字壓扁扁。"
   },
   {
     id: "PRJ-06",
-    title: "CHROMATIC NOISE 色彩噪點",
-    category: "PHOTO",
-    year: "2023",
-    client: "當代視覺季刊",
-    medium: "掃描器實驗攝影 / 混合媒材",
+    title: "CACTUS BRO",
+    category: "OTHER",
+    year: "2026",
+    client: "作業 / 3D",
+    medium: "電繪 / ZBrush",
     img: "images/works/work-06.png",
     images: [ 
       "images/works/work-06.png",
@@ -94,15 +94,15 @@ const PROJECTS = [
       "images/works/work-06c.png",
       "images/works/work-06d.png",
     ],
-    desc: "利用平台式掃描器在掃描過程中移動透明壓克力與反光材質，捕捉光線折射與數位感測器產生的意外色彩條紋。"
+    desc: "仙人掌老兄會在萬聖節出沒，看似恐怖其實很Nice，不能吃東西跟說話，只會ㄟㄟ叫，有點怕冷尤其是臉，他會帶口罩保暖，喜歡裝酷跟聽重金屬音樂還有寶貝沒有錢，他是平底鍋性戀。"
   },
   {
     id: "PRJ-07",
-    title: "TYPE FOUNDRY 09 字體實驗",
-    category: "GRAPHIC",
-    year: "2023",
-    client: "字體設計工作坊",
-    medium: "點陣字體設計 / 動態海報",
+    title: "DTK FAN ARTS",
+    category: "ARTWORK",
+    year: "2026",
+    client: "純爽",
+    medium: "電繪 / CLIP STUDIO PAINT",
     img: "images/works/work-07.png",
     images: [ 
       "images/works/work-07a.png",
@@ -112,15 +112,15 @@ const PROJECTS = [
       "images/works/work-07e.png",
       "images/works/work-07f.png",
     ],
-    desc: "以低解析度螢幕像素為靈感開發的實驗性中英文字體系統，結合動態海報展現字體在極端縮放下的幾何張力。"
+    desc: "愛來自靈魂吃吃者，新鮮出爐，新鮮的肉體，新鮮的靈魂，更多靈魂請移步社群平台。"
   },
   {
     id: "PRJ-08",
-    title: "OBJECT MEMORY 器物記憶庫",
-    category: "WEB",
-    year: "2022",
-    client: "文化記憶保存計畫",
-    medium: "3D 掃描 / 網頁典藏館",
+    title: "JASSIE BUSINESS CARD",
+    category: "LAYOUT",
+    year: "2026",
+    client: "作業 / 名片設計",
+    medium: "排版 / Adobe InDesign",
     img: "images/works/work-08.png",
     images: [ 
       "images/works/work-08a.png",
@@ -132,15 +132,15 @@ const PROJECTS = [
       "images/works/work-08g.png",
       "images/works/work-08h.png",
     ],
-    desc: "將日常舊物（隨身聽、軟碟片、老式相機）進行數位化建檔，並以散落拼貼的網頁形式呈現每件物品背後的故事。"
+    desc: "我喜歡色塊，感覺好溫馨，我在做這個的同時在看恐怖遊戲直播。"
   },
    {
     id: "PRJ-09",
-    title: "TYPE FOUNDRY 09 字體實驗",
-    category: "GRAPHIC",
-    year: "2023",
-    client: "字體設計工作坊",
-    medium: "點陣字體設計 / 動態海報",
+    title: "MARLIN",
+    category: "ARTWORK",
+    year: "2025",
+    client: "作業 / 表現技法",
+    medium: "電繪 / CLIP STUDIO PAINT",
     img: "images/works/work-09.png",
     images: [ 
       "images/works/work-09a.png",
@@ -148,15 +148,15 @@ const PROJECTS = [
       "images/works/work-09d.png",
       "images/works/work-09b.png",
     ],
-    desc: "以低解析度螢幕像素為靈感開發的實驗性中英文字體系統，結合動態海報展現字體在極端縮放下的幾何張力。"
+    desc: "大尖叫我大概畫不出第二次了，真的花超多超多時間還有精神摳摳摳累死，我活到80歲還是會把這張拿出來吹噓，不吹白不吹，女孩別低頭皇冠會掉。"
   },
     {
     id: "PRJ-06",
-    title: "CHROMATIC NOISE 色彩噪點",
-    category: "PHOTO",
-    year: "2023",
-    client: "當代視覺季刊",
-    medium: "掃描器實驗攝影 / 混合媒材",
+    title: "JASSIE PICTURES",
+    category: "OTHER",
+    year: "2026",
+    client: "作業 / 表現技法",
+    medium: "電繪 / 綜合媒材",
     img: "images/works/work-10.png",
     images: [ 
       "images/works/work-10a.png",
@@ -165,7 +165,7 @@ const PROJECTS = [
       "images/works/work-10d.png",
       "images/works/work-10e.png",
     ],
-    desc: "利用平台式掃描器在掃描過程中移動透明壓克力與反光材質，捕捉光線折射與數位感測器產生的意外色彩條紋。"
+    desc: "黃ㄕㄕ特別合輯，用很多大一的照片很爽喔謝謝攝影課在這堂課上助我一臂之力十分感激。"
   },
 ];
 
@@ -776,8 +776,8 @@ function runIntro() {
 const VIEW_TITLES = {
   canvas: ["BASKET", "臭臭籃子"],
   archive: ["INDEX", "作品清單"],
-  about: ["INFO", "關於與經歷"],
-  contact: ["MSG", "聯絡與留言"]
+  about: ["INFO", "我的經歷"],
+  contact: ["MSG", "與我聯絡"]
 };
 let wipeBusy = false;
 
