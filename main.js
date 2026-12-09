@@ -537,7 +537,7 @@ function openProjectModal(index) {
   const proj = PROJECTS[index];
   if (!proj) return;
 
-  document.getElementById("modal-window-title").textContent = `${proj.id}_${proj.category}.EXE — 專案檢視器`;
+  document.getElementById("modal-window-title").textContent = `${proj.id}_${proj.category}.EXE 作品檢視器`;
   document.getElementById("modal-category-badge").textContent = proj.category;
   document.getElementById("modal-title").textContent = proj.title;
   document.getElementById("modal-year").textContent = proj.year;
