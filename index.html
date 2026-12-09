@@ -14,19 +14,19 @@
 </head>
 <body data-view="canvas">
 
-  <!-- 載入動畫（圖片載入完成後消失，物件以定格動畫飛入） -->
+  <!-- 載入動畫 -->
   <div id="loader" role="status" aria-live="polite">
     <div class="sticker s-burst c-red loader-burst"><small>LOADING</small><b><span id="loader-num">0</span>%</b><small>SLAY</small></div>
     <div class="sticker s-notch c-yellow loader-tag">PLEASE WAIT 等等偶!</div>
   </div>
 
-  <!-- 頁面轉場：螢光色塊 + 頁名 -->
+  <!-- 頁面轉場 -->
   <div id="wipe" aria-hidden="true">
     <i class="wipe-block"></i><i class="wipe-block"></i><i class="wipe-block"></i><i class="wipe-block"></i>
     <div class="wipe-text"><span class="wipe-en"></span><span class="wipe-zh"></span></div>
   </div>
 
-  <!-- ==================== 頂部導覽列（貼紙按鈕） ==================== -->
+  <!-- 頂部導覽列 -->
   <header class="top-bar">
     <div class="top-row">
 
@@ -47,21 +47,21 @@
       </nav>
     </div>
 
-    <!-- 復古跑馬燈：和貼紙按鈕列一起固定在頁面上方 -->
+    <!-- 跑馬燈黏在導覽列 -->
     <div class="marquee-bar">
     <div class="marquee-track">
-      ★ WELCOME TO JASSSSSIE07_ART.SITE ★ 可直接用滑鼠或手指拖拉移動臭臭籃子裡的任何物件，點擊作品卡片可以看更多精彩內容ㄛ！ ★ PORTFOLIO 2025~2026 CREATED FROM HUANG YONGSHIH ★
+      ★ WELCOME TO JASSSSSIE07_ART.SITE ★ 可直接用滑鼠或手指拖拉移動臭臭籃子裡的任何物件，點擊作品卡片可以看更多精彩內容ㄛ！676767676767 ★ PORTFOLIO 2025~2026 CREATED FROM HUANG YONGSHIH ★
     </div>
   </div>
   </header>
 
 
-  <!-- ==================== 主內容切換區 ==================== -->
+  <!-- 主內容切換區 -->
   <main id="app-container">
 
-    <!-- 視圖 1：互動式散落拖拉畫布 (Osichuan Style) -->
+    <!-- 拖拉臭臭籃子 -->
     <section id="view-canvas" class="page-view active">
-      <!-- 畫布懸浮控制列 -->
+      <!-- 臭臭籃上按鈕 -->
       <div class="canvas-hud">
         <div class="filter-group">
           <button class="sticker s-notch c-cream active" style="--rot: -2deg" data-filter="ALL" onclick="filterCanvas('ALL')">ALL<small>全部</small></button>
@@ -76,24 +76,24 @@
         </div>
       </div>
 
-      <!-- 購物籃（圖1，去背後孔洞會露出底色）與散落物件 -->
+      <!-- 臭臭籃與物件 -->
       <img id="basket" class="basket" alt="" draggable="false">
       <div id="scatter-stage"></div>
     </section>
 
-    <!-- 視圖 2：作品目錄清單 (Archive Index) -->
+    <!-- 作品目錄清單 -->
     <section id="view-archive" class="page-view">
       <div class="content-wrapper">
         <div class="retro-box">
           <div class="window-titlebar">
-            <span>C:\PORTFOLIO\PROJECT_INDEX.DIR — 完整作品目錄</span>
+            <span>黃ㄕㄕ的作品目錄清單</span>
             <div class="window-controls">
               <span class="win-ctrl-btn" onclick="switchView('canvas')">×</span>
             </div>
           </div>
           <div class="archive-table-wrap">
             <p style="margin-bottom: 12px; font-size: 13px;">
-              點擊任一列即可開啟專案詳細視窗與多圖預覽。
+              點擊看更多精彩內容ㄛ！
             </p>
             <table class="retro-table">
               <thead>
