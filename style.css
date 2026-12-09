@@ -574,7 +574,7 @@ footer.status-bar { position: fixed; left: 10px; right: 10px; bottom: 6px; z-ind
   .loader-burst, .loader-tag, .wipe-block, .wipe-text, .marquee-track { animation: none !important; }
 }
 
-:root { --film-strength: 1; }   /* 0 = 關閉，1 = 預設，可調 0~1.5 */
+:root { --film-strength: 0.5; }   /* 0 = 關閉，1 = 預設，可調 0~1.5 */
 
 body::before, body::after { content:""; position:fixed; inset:0; z-index:99999; pointer-events:none; }
 body::before { background: var(--grain) 0 0 / 200px; mix-blend-mode: overlay;
