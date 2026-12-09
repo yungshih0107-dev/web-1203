@@ -65,7 +65,7 @@ const PROJECTS = [
   },
   {
     id: "PRJ-05",
-    title: "田中一光 BOOK COVER",
+    title: "TANAKA IKKO BOOK COVER",
     category: "LAYOUT",
     year: "2026",
     client: "作業 / 書封設計",
