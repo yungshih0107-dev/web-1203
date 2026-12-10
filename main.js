@@ -718,12 +718,22 @@ function prepareIntro() {
   const R = Math.hypot(W, H) * 0.75;
   document.getElementById("scatter-stage").classList.add("intro");
 
-  draggableElements.forEach((item) => {
-    const angle = Math.random() * Math.PI * 2;
-    item.fx = item.x;
-    item.fy = item.y;
-    item.el.style.transform = `translate3d(${W / 2 + Math.cos(angle) * R - item.el.offsetWidth / 2}px, ${H / 2 + Math.sin(angle) * R}px, 0)`;
-    setTilt(item, randomTilt(40));
+    draggableElements.forEach((item) => {
+    item.stop();
+    // 落點範圍 = 購物籃「開口」：從籃子圖片四邊往內縮（避開提把與邊框）
+    const z = basketRect, k = BASKET_INNER, pad = 16;
+    const inX = z.x + z.w * k.l, inW = z.w * (1 - k.l - k.r);
+    const inY = z.y + z.h * k.t, inH = z.h * (1 - k.t - k.b);
+    const spanX = Math.max(0, inW - item.el.offsetWidth - pad * 2);    // 卡片可移動的範圍
+    const spanY = Math.max(0, inH - item.el.offsetHeight - pad * 2);
+    const rx = (Math.random() + Math.random()) / 2;                    // 兩個亂數平均 → 偏向籃子中央
+    const ry = (Math.random() + Math.random()) / 2;
+    const x = inX + (inW - item.el.offsetWidth) / 2 + (rx - 0.5) * spanX;   // 卡片比開口大時就置中
+    const y = inY + (inH - item.el.offsetHeight) / 2 + (ry - 0.5) * spanY;
+    item.tilt = randomTilt(6);
+    setTilt(item, item.tilt);
+    item.el.classList.toggle("is-animating", withAnimation);
+    moveItem(item, x, y);
   });
 }
 
